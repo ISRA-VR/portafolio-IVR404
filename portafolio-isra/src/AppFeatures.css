@@ -171,13 +171,7 @@ main { padding-top: 76px; }
 .hero-goal { max-width: 570px; margin-top: 17px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .hero-goal strong { color: var(--green); font-weight: 500; }
 .button-secondary { color: var(--text); border-color: rgba(148,163,184,.25); background: rgba(17,24,39,.7); }
-.education,.services { padding: 45px 0 105px; }
-.education-card { display: flex; align-items: flex-start; gap: 18px; padding: 26px; border: 1px solid var(--line); background: linear-gradient(145deg,rgba(17,24,39,.86),rgba(10,15,25,.75)); }
-.education-card + .education-card { margin-top: 12px; }
-.education-mark { display: grid; flex: 0 0 auto; place-items: center; width: 42px; height: 42px; color: var(--blue); border: 1px solid rgba(56,189,248,.2); background: rgba(56,189,248,.06); }
-.education-card h3 { margin: 0 0 9px; font-size: 16px; }
-.education-card p,.education-details { color: var(--muted); font-size: 12px; line-height: 1.8; }
-.education-details { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 14px; }
+.services { padding: 45px 0 105px; }
 .service-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
 .service-card { min-height: 165px; padding: 22px; border: 1px solid var(--line); background: rgba(17,24,39,.54); }
 .service-card h3 { margin: 18px 0 9px; font-size: 15px; }
@@ -296,9 +290,7 @@ main { padding-top: 76px; }
   .modal-gallery-controls { right: 10px; bottom: 30px; left: 10px; }
   .modal-gallery-controls button { width: 40px; height: 40px; border-radius: 50%; }
   .project-card { flex-basis: 86vw; }
-  .education,.services { padding: 30px 0 75px; }
-  .education-card { padding: 20px 16px; }
-  .education-card h3 { font-size: 14px; line-height: 1.5; }
+  .services { padding: 30px 0 75px; }
   .skills-grid { align-items: stretch; }
   .skill-card { min-width: 0; padding: 17px 14px; }
   .skill-items li small { font-size: 8px; }

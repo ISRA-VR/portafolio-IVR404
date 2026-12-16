@@ -6,9 +6,9 @@ export default function SkillsMatrix() {
   return (
     <section className="skills section-frame" id="habilidades">
       <SectionHeading
-        eyebrow="04 / Habilidades"
+        eyebrow="03 / Habilidades"
         title={<>Un stack para <span>mover ideas.</span></>}
-        copy="Tecnologías respaldadas por los proyectos del portafolio."
+        copy="Estas son algunas de las tecnologías y herramientas que he utilizado."
       />
       <div className="skills-grid">
         {skillAreas.map((skill) => (
@@ -20,7 +20,6 @@ export default function SkillsMatrix() {
                 <li key={item.name}>
                   <strong>{item.name}</strong>
                   <span>{item.level}</span>
-                  <small>Proyecto: {item.project}</small>
                 </li>
               ))}
             </ul>

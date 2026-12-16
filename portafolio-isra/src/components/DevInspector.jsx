@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import Icon from './Icon'
 import SectionHeading from './SectionHeading'
-import { profile, projects, skillAreas, socialLinks } from '../data/portfolioData'
+import { education, profile, projects, skillAreas, socialLinks } from '../data/portfolioData'
 
 const suggestedQuestions = [
   '¿Quién es Israel?',
+  '¿Qué formación académica tiene?',
   '¿Qué servicios ofrece?',
   '¿Qué proyectos ha desarrollado?',
   '¿Qué tecnologías usa para frontend?',
@@ -25,6 +26,21 @@ function describeProject(project) {
   return `${project.title}\n${project.description}\nMi aportación: ${project.contribution}.\nEquipo: ${project.teamContribution}.\nStack: ${project.stack.join(', ')}.\nArquitectura: ${project.architecture}\nDecisiones: ${project.decisions}`
 }
 
+function describeEducation() {
+  return education
+    .map((item) => {
+      const details = [
+        `Periodo: ${item.period}`,
+        item.progress && `Avance: ${item.progress}`,
+        item.expectedGraduation && `Egreso previsto: ${item.expectedGraduation}`,
+        item.graduation && `Egreso: ${item.graduation}`,
+      ].filter(Boolean)
+
+      return `${item.degree} (${item.status}), ${item.institution}. ${details.join('. ')}.`
+    })
+    .join('\n')
+}
+
 function getAgentResponse(question) {
   const query = normalizeText(question)
   const selectedProject = projects.find((project) => {
@@ -37,6 +53,10 @@ function getAgentResponse(question) {
   })
 
   if (selectedProject) return describeProject(selectedProject)
+
+  if (/(educacion|formacion|estudios|estudio|universidad|carrera|egreso|graduacion|tsu|tecnico superior)/.test(query)) {
+    return `Formación académica:\n${describeEducation()}`
+  }
 
   if (/(solucion|que hace|construye|tipo de trabajo|que desarrolla)/.test(query)) {
     return 'Israel ha trabajado en proyectos de sitios y aplicaciones web, tiendas en línea y sistemas de gestión. Consulta la sección de servicios para ver qué ofrece como freelance.'
@@ -207,7 +227,7 @@ export default function DevInspector() {
   return (
     <section className="inspector section-frame" id="inspector">
       <SectionHeading
-        eyebrow="06 / Conoce a Israel"
+        eyebrow="05 / Conoce a Israel"
         title={<>Asistente del <span>portafolio.</span></>}
         copy="Una forma rápida e interactiva de conocer mi perfil, lo que hago y los proyectos que he desarrollado."
       />

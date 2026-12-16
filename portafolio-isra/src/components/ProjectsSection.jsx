@@ -81,9 +81,9 @@ export default function ProjectsSection() {
   return (
     <section className="projects section-frame" id="proyectos">
       <SectionHeading
-        eyebrow="05 / Proyectos"
+        eyebrow="04 / Proyectos"
         title={<>Lo que estoy <span>construyendo.</span></>}
-        copy=""
+        copy="Actualizando constantemente mi portafolio con nuevos proyectos y experiencias."
       />
       <div className="project-carousel" aria-label="Galería de proyectos">
         <div className="projects-grid" ref={gridRef} onScroll={updateActiveFromScroll}>

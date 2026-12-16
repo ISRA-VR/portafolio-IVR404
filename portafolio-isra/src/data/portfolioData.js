@@ -22,48 +22,64 @@ export const profile = {
   bio: 'Soy estudiante de Ingeniería en Desarrollo de Software Multiplataforma en Puebla, México. En mis proyectos he trabajado en interfaces web, aplicaciones de gestión, lógica de servidor y bases de datos.',
 }
 
-const skillLevelPending = 'Aprendiendo'
-const skillLevelIntermediate = 'Intermedio'
-const skillLevelBeginner = 'Básico'
+export const education = [
+  {
+    status: 'En curso',
+    degree: 'Ingeniería en Desarrollo de Software Multiplataforma',
+    institution: 'Universidad Tecnológica de Tecamachalco',
+    period: '2026–2028',
+    progress: 'Cuatrimestre 07 de 12',
+    expectedGraduation: '2028',
+  },
+  {
+    status: 'Concluido',
+    degree: 'Técnico Superior Universitario (T.S.U.)',
+    institution: 'Universidad Tecnológica de Tecamachalco',
+    period: '2024–2026',
+    graduation: '24 de noviembre de 2026',
+  },
+]
 
 export const skillAreas = [
   {
     title: 'Frontend',
     icon: 'code',
     items: [
-      { name: 'HTML', level: 'Avanzado', project: 'Gym Buddy + Fit Partner; Zapatería' },
-      { name: 'CSS', level: 'Avanzado', project: 'Gym Buddy + Fit Partner; Zapatería' },
-      { name: 'JavaScript', level: 'Avanzado', project: 'Gym Buddy + Fit Partner; Zapatería' },
-      { name: 'React', level: skillLevelIntermediate, project: 'NOVA-SHOP; Zapatería' },
-      { name: 'Bootstrap', level: skillLevelIntermediate, project: 'Gym Buddy + Fit Partner; NOVA-SHOP; Zapatería' },
+      { name: 'HTML'},
+      { name: 'CSS' },
+      { name: 'JavaScript' },
+      { name: 'React' },
+      { name: 'Bootstrap' },
     ],
   },
   {
     title: 'Backend',
     icon: 'server',
     items: [
-      { name: 'Node.js y Express', level: skillLevelBeginner, project: 'NOVA-SHOP; Zapatería' },
-      { name: 'PHP y Laravel', level: skillLevelIntermediate, project: 'Gym Buddy + Fit Partner' },
-      { name: 'Python', level: skillLevelIntermediate, project: 'Math-Climber GAME' },
-      { name: 'APIs REST', level: skillLevelBeginner, project: 'NOVA-SHOP; Zapatería' },
+      { name: 'Node.js y Express' },
+      { name: 'PHP y Laravel' },
+      { name: 'Python' },
+      { name: 'APIs REST' },
     ],
   },
   {
     title: 'Bases de datos',
     icon: 'database',
     items: [
-      { name: 'MySQL', level: skillLevelIntermediate, project: 'Zapatería; Gym Buddy + Fit Partner' },
-      { name: 'PostgreSQL', level: skillLevelIntermediate, project: 'NOVA-SHOP' },
-      { name: 'SQLite', level: skillLevelIntermediate, project: 'Math-Climber GAME' },
+      { name: 'MySQL' },
+      { name: 'PostgreSQL' },
+      { name: 'MongoDB' },
+      { name: 'Firebase' },
     ],
   },
   {
     title: 'Herramientas de proyecto',
     icon: 'layers',
     items: [
-      { name: 'Pygame', level: skillLevelPending, project: 'Math-Climber GAME' },
-      { name: 'Tkinter', level: skillLevelPending, project: 'Math-Climber GAME' },
-      { name: 'JWT', level: skillLevelIntermediate, project: 'Zapatería' },
+      { name: 'Pygame' },
+      { name: 'Tkinter' },
+      { name: 'JWT' },
+      { name: 'AWS' },
     ],
   },
 ]
@@ -134,4 +150,5 @@ export const socialLinks = [
   { label: 'WhatsApp', handle: '@dev_isra404', href: 'https://wa.me/522492144669', icon: 'whatsapp' },
   { label: 'Gmail', handle: profile.email, href: `mailto:${profile.email}`, icon: 'mail' },
   { label: 'GitHub', handle: 'github.com/ISRA-VR', href: 'https://github.com/ISRA-VR', icon: 'github' },
+  { label: 'AWS Builder', handle: '@isravr', href: 'https://builder.aws.com/community/@isravr?tab=badges', icon: 'aws' },
 ]

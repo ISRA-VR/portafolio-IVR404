@@ -4,7 +4,6 @@ import { socialLinks } from '../data/portfolioData'
 
 const links = [
   { label: 'Inicio', href: '#inicio' },
-  { label: 'Educación', href: '#educacion' },
   { label: 'Servicios', href: '#servicios' },
   { label: 'Proyectos', href: '#proyectos' },
   { label: 'Habilidades', href: '#habilidades' },

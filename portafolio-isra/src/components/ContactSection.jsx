@@ -55,9 +55,8 @@ export default function ContactSection() {
   return (
     <section className="contact section-frame" id="contacto">
       <div className="contact-copy">
-        <SectionHeading eyebrow="07 / Contacto" title={<>Contáctame y <span>trabajemos juntos.</span></>} />
+        <SectionHeading eyebrow="06 / Contacto" title={<>Contáctame y <span>trabajemos juntos.</span></>} />
         <p>¿Tienes una idea, un reto o una oportunidad? Escríbeme para conversar.</p>
-        <a className="button button-primary" href={`mailto:${profile.email}`}>Escríbeme por Gmail <Icon name="arrowUpRight" size={17} /></a>
       </div>
       <form
         className="contact-form"
